@@ -63,7 +63,6 @@ The code we publish is the code we run. Every public repository, with its live d
 | Repository | What it is | Stars | Live |
 |---|---|---|---|
 | [**ai-real-estate-assistant**](https://github.com/AleksNeStu/ai-real-estate-assistant) | Open-source AI real estate assistant: RAG + vector search over your own listings, 17 LLM providers, FastAPI + Next.js. Run it on your own server with Docker, or try the live demo. | 330 | [open](https://realty.kittray.com) |
-| [**ai-news-scraper**](https://github.com/AleksNeStu/ai-news-scraper) | AI-powered news scraper with semantic search, RSS subscriptions, and AI-generated summaries. FastAPI + Next.js + ChromaDB monorepo. | 0 | [open](https://nestlab.tech?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme) |
 
 **AleksNeStu/ai-real-estate-assistant** - 330 stars, 117 forks, MIT.
 
