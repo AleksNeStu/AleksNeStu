@@ -9,11 +9,14 @@
 <a href="https://www.linkedin.com/in/avnesterovich"><img src="assets/badge-hire.svg" alt="Work with me" height="28"></a>
 <a href="https://nestlab.tech?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/badge-brand.svg" alt="NestLab Tech" height="28"></a>
 
+
+<img src="assets/tech/python.svg" alt="Python" height="26"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="26"> <img src="assets/tech/typescript.svg" alt="TypeScript" height="26"> <img src="assets/tech/next-js.svg" alt="Next.js" height="26"> <img src="assets/tech/react.svg" alt="React" height="26"> <img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="26"> <img src="assets/tech/redis.svg" alt="Redis" height="26"> <img src="assets/tech/docker.svg" alt="Docker" height="26"> <img src="assets/tech/github-actions.svg" alt="GitHub Actions" height="26"> <img src="assets/tech/cloudflare.svg" alt="Cloudflare" height="26"> <img src="assets/tech/llm-rag.svg" alt="LLM / RAG" height="26"> <img src="assets/tech/playwright.svg" alt="Playwright" height="26">
+
 </div>
 
 I build production backends and AI systems in Python and TypeScript, and run NestLab Tech, where I ship my own SaaS products. Alongside it I take on a small number of engagements: B2B contracts, and senior backend or AI roles where the fit is right.
 
-[What I do](#what-i-do) · [Work with me](#work-with-me) · [Open source](#open-source) · [What I build at NestLab Tech](#what-i-build-at-nestlab-tech) · [Stack](#stack)
+[What I do](#what-i-do) · [How I ship](#how-i-ship) · [In numbers](#in-numbers) · [Work with me](#work-with-me) · [Open source](#open-source) · [What I build at NestLab Tech](#what-i-build-at-nestlab-tech) · [Stack](#stack)
 
 ---
 
@@ -24,6 +27,35 @@ I build production backends and AI systems in Python and TypeScript, and run Nes
 | **Backend engineering** | Python (FastAPI) and TypeScript (Next.js, Node) services, PostgreSQL and Redis, clean APIs, tests that run in CI. |
 | **AI and LLM integration** | Retrieval (RAG, vector search), assistants and extraction across many LLM providers, with evaluation and cost limits. |
 | **Production delivery** | Docker, GitHub Actions CI/CD, monitoring, backups and security hardening on EU infrastructure, from first commit to operation. |
+
+---
+
+## How I ship
+
+The whole lifecycle, the same way on every product: the tools below are the ones running in production now.
+
+| Stage | What I use |
+|---|---|
+| **Plan** | Written scope and acceptance criteria per task, a task graph with dependencies (TaskMaster), architecture decision records |
+| **Build** | Python 3.12 + FastAPI, TypeScript + Next.js 16 / React 19, Drizzle ORM, Better Auth, Tailwind + shadcn/ui |
+| **Test** | pytest, Vitest, Playwright e2e and visual baselines, axe accessibility, local CI inside Docker so local and CI give the same result |
+| **Review** | Cross-model AI code review, Semgrep OWASP SAST, secret scanning, dependency audit |
+| **CI/CD** | GitHub Actions with SHA-pinned actions, read-only permissions, SBOM and provenance on images, GHCR, staging before production |
+| **Deploy** | Dokploy on own VPS fleet (EU), Cloudflare Workers and Pages, PostgreSQL, Redis |
+| **Operate** | Uptime Kuma, Sentry, health endpoints, restic + pg_dump backups with restore drills, Cloudflare WAF and rate limits |
+| **Grow** | Technical SEO and GEO: JSON-LD, llms.txt, markdown twins, IndexNow, Google Search Console, Bing Webmaster, PostHog analytics, Brevo email |
+
+---
+
+## In numbers
+
+Counted from the studio's own repositories on 2026-12-10.
+
+| | |
+|---|---|
+| **17** | products and services tracked in one placement matrix (auth, payments, deploy, backup, monitoring, SEO per product) |
+| **19** | repositories with their own CI, **150** GitHub Actions workflows |
+| **3762** | engineering tasks closed, each one tracked with a written scope in the repository it belongs to |
 
 ---
 
