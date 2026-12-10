@@ -10,13 +10,33 @@
 <a href="https://nestlab.tech?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/badge-brand.svg" alt="NestLab Tech" height="28"></a>
 
 
-<img src="assets/tech/python.svg" alt="Python" height="26"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="26"> <img src="assets/tech/typescript.svg" alt="TypeScript" height="26"> <img src="assets/tech/next-js.svg" alt="Next.js" height="26"> <img src="assets/tech/react.svg" alt="React" height="26"> <img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="26"> <img src="assets/tech/redis.svg" alt="Redis" height="26"> <img src="assets/tech/docker.svg" alt="Docker" height="26"> <img src="assets/tech/github-actions.svg" alt="GitHub Actions" height="26"> <img src="assets/tech/cloudflare.svg" alt="Cloudflare" height="26"> <img src="assets/tech/llm-rag.svg" alt="LLM / RAG" height="26"> <img src="assets/tech/playwright.svg" alt="Playwright" height="26">
+<img src="assets/tech/python.svg" alt="Python" height="26"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="26"> <img src="assets/tech/typescript.svg" alt="TypeScript" height="26"> <img src="assets/tech/next-js.svg" alt="Next.js" height="26"> <img src="assets/tech/llm-rag.svg" alt="LLM / RAG" height="26"> <img src="assets/tech/aws-gcp-azure.svg" alt="AWS · GCP · Azure" height="26">
 
 </div>
 
 I build production backends and AI systems in Python and TypeScript, and run NestLab Tech, where I ship my own SaaS products. Alongside it I take on a small number of engagements: B2B contracts, and senior backend or AI roles where the fit is right.
 
-[What I do](#what-i-do) · [How I ship](#how-i-ship) · [In numbers](#in-numbers) · [Work with me](#work-with-me) · [Open source](#open-source) · [What I build at NestLab Tech](#what-i-build-at-nestlab-tech) · [Stack](#stack)
+> Go-to-market engineer: I take a product from idea to paying users myself - backend, AI, DevOps, performance and cloud cost, SEO and GEO, outreach and marketing.
+
+[Stack](#stack) · [What I do](#what-i-do) · [How I ship](#how-i-ship) · [In numbers](#in-numbers) · [Work with me](#work-with-me) · [Open source](#open-source) · [What I build at NestLab Tech](#what-i-build-at-nestlab-tech)
+
+---
+
+## Stack
+
+| | |
+|---|---|
+| **Backend** | <img src="assets/tech/python.svg" alt="Python" height="26"> <img src="assets/tech/fastapi.svg" alt="FastAPI" height="26"> <img src="assets/tech/sqlalchemy.svg" alt="SQLAlchemy" height="26"> <img src="assets/tech/alembic.svg" alt="Alembic" height="26"> <img src="assets/tech/asyncio.svg" alt="AsyncIO" height="26"> <img src="assets/tech/rest-apis.svg" alt="REST APIs" height="26"> <img src="assets/tech/node-js.svg" alt="Node.js" height="26"> <img src="assets/tech/microservices.svg" alt="Microservices" height="26"> |
+| **AI & LLM** | <img src="assets/tech/rag.svg" alt="RAG" height="26"> <img src="assets/tech/langchain.svg" alt="LangChain" height="26"> <img src="assets/tech/openai.svg" alt="OpenAI" height="26"> <img src="assets/tech/anthropic-claude.svg" alt="Anthropic Claude" height="26"> <img src="assets/tech/aws-bedrock.svg" alt="AWS Bedrock" height="26"> <img src="assets/tech/azure-openai.svg" alt="Azure OpenAI" height="26"> <img src="assets/tech/mcp.svg" alt="MCP" height="26"> <img src="assets/tech/vector-search.svg" alt="Vector search" height="26"> <img src="assets/tech/tool-calling.svg" alt="Tool calling" height="26"> <img src="assets/tech/llm-evals.svg" alt="LLM evals" height="26"> |
+| **Frontend** | <img src="assets/tech/typescript.svg" alt="TypeScript" height="26"> <img src="assets/tech/next-js.svg" alt="Next.js" height="26"> <img src="assets/tech/react.svg" alt="React" height="26"> <img src="assets/tech/tailwind.svg" alt="Tailwind" height="26"> <img src="assets/tech/shadcn-ui.svg" alt="shadcn/ui" height="26"> <img src="assets/tech/tanstack.svg" alt="TanStack" height="26"> |
+| **Cloud** | <img src="assets/tech/aws.svg" alt="AWS" height="26"> <img src="assets/tech/gcp.svg" alt="GCP" height="26"> <img src="assets/tech/azure.svg" alt="Azure" height="26"> <img src="assets/tech/cloudflare.svg" alt="Cloudflare" height="26"> <img src="assets/tech/serverless.svg" alt="Serverless" height="26"> |
+| **DevOps & CI/CD** | <img src="assets/tech/docker.svg" alt="Docker" height="26"> <img src="assets/tech/github-actions.svg" alt="GitHub Actions" height="26"> <img src="assets/tech/terraform.svg" alt="Terraform" height="26"> <img src="assets/tech/dokploy.svg" alt="Dokploy" height="26"> <img src="assets/tech/linux-vps.svg" alt="Linux VPS" height="26"> <img src="assets/tech/uptime-kuma.svg" alt="Uptime Kuma" height="26"> <img src="assets/tech/sentry.svg" alt="Sentry" height="26"> |
+| **Data** | <img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="26"> <img src="assets/tech/redis.svg" alt="Redis" height="26"> <img src="assets/tech/sql.svg" alt="SQL" height="26"> <img src="assets/tech/chromadb.svg" alt="ChromaDB" height="26"> <img src="assets/tech/etl-elt.svg" alt="ETL / ELT" height="26"> |
+| **Testing** | <img src="assets/tech/pytest.svg" alt="pytest" height="26"> <img src="assets/tech/vitest.svg" alt="Vitest" height="26"> <img src="assets/tech/playwright.svg" alt="Playwright" height="26"> <img src="assets/tech/selenium.svg" alt="Selenium" height="26"> <img src="assets/tech/e2e-testing.svg" alt="E2E testing" height="26"> |
+| **Growth** | <img src="assets/tech/technical-seo.svg" alt="Technical SEO" height="26"> <img src="assets/tech/geo-aeo.svg" alt="GEO / AEO" height="26"> <img src="assets/tech/json-ld.svg" alt="JSON-LD" height="26"> <img src="assets/tech/search-console.svg" alt="Search Console" height="26"> <img src="assets/tech/posthog.svg" alt="PostHog" height="26"> <img src="assets/tech/email-automation.svg" alt="Email automation" height="26"> |
+
+**Cloud:** AWS, GCP and Azure in production (GCP 8 years, AWS 6, Azure 4).  
+**Certified:** Claude Certified Architect – Foundations (Anthropic) · AWS Certified Developer – Associate · Google Professional Cloud Architect
 
 ---
 
@@ -83,23 +103,6 @@ Retrieval over 17 LLM providers behind one interface, in 9 languages.
 [Live demo](https://realty.kittray.com)
 
 <img src="https://raw.githubusercontent.com/AleksNeStu/ai-real-estate-assistant/dev/assets/screenshots/home-dark.png" alt="OpenStore - property search" width="700">
-
----
-
-## Stack
-
-The stack the open-source project runs on, mirrored from its own Tech Stack table.
-
-| Layer | Technology |
-|---|---|
-| Backend API | FastAPI (Python `3.12+`) |
-| Frontend | Next.js `16` + React `19` |
-| Vector DB | ChromaDB (semantic search + MMR reranking) |
-| Relational DB | PostgreSQL / SQLite |
-| LLM providers | OpenAI, Anthropic, Google, Grok, DeepSeek, MiniMax, OpenRouter, Together AI, Fireworks AI, HuggingFace, Groq, Mistral, Qwen, ZAI, Moonshot, OpenCode, local Ollama |
-| Container | Docker / Docker Compose |
-| CI/CD | GitHub Actions (CI, GHCR images, deploy) |
-| Monitoring | Uptime Kuma + structured logs |
 
 ---
 
