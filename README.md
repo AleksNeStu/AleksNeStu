@@ -4,19 +4,20 @@
 
 # Aleksandr Nesterovich
 
-**Senior backend & AI engineer · Founder of NestLab Tech**
+**Senior backend & AI engineer · Go-to-market engineer · Founder of NestLab Tech**
 
 <a href="https://www.linkedin.com/in/avnesterovich"><img src="assets/badge-hire.svg" alt="Work with me" height="28"></a>
 <a href="https://nestlab.tech?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/badge-brand.svg" alt="NestLab Tech" height="28"></a>
 
-
-<img src="assets/tech/python.svg?v=5cb96849" alt="Python" height="28"> <img src="assets/tech/fastapi.svg?v=8d2a40ca" alt="FastAPI" height="28"> <img src="assets/tech/typescript.svg?v=cc05b0c0" alt="TypeScript" height="28"> <img src="assets/tech/next-js.svg?v=838f3ead" alt="Next.js" height="28"> <img src="assets/tech/anthropic-claude.svg?v=6f18ab12" alt="Anthropic Claude" height="28"> <img src="assets/tech/mcp.svg?v=9abc115f" alt="MCP" height="28"> <img src="assets/tech/aws.svg?v=04895fca" alt="AWS" height="28"> <img src="assets/tech/gcp.svg?v=edf8645e" alt="GCP" height="28"> <img src="assets/tech/azure.svg?v=093d35ab" alt="Azure" height="28"> <img src="assets/tech/cloudflare.svg?v=9b66514f" alt="Cloudflare" height="28"> <img src="assets/tech/ovh.svg?v=865406ff" alt="OVH" height="28"> <img src="assets/tech/docker.svg?v=714ba42f" alt="Docker" height="28">
-
 </div>
 
-I build production backends and AI systems in Python and TypeScript, and run NestLab Tech, where I ship my own SaaS products. Alongside it I take on a small number of engagements: B2B contracts, and senior backend or AI roles where the fit is right.
+I have built and run production systems for more than ten years. For the last three I have worked as a full-cycle go-to-market engineer on an agentic SDLC I built myself: idea, code, deploy, operation and growth, automated end to end. The same pipeline delivers work for clients (B2B contracts, senior backend or AI roles) and the studio's own products at NestLab Tech.
 
-> Go-to-market engineer for three years, in production with paying customers: I take a product from idea to revenue myself - backend, AI, DevOps, performance and cloud cost, SEO and GEO, outreach and marketing. Every studio product runs on an agentic SDLC I built and operate: AI agents plan, build, test, review and deploy behind CI gates.
+| **10+ years** | **3 years** | **Clients + own products** |
+|---|---|---|
+| building and running production systems | full-cycle go-to-market engineering on an agentic SDLC | the same automated pipeline for both |
+
+> I take a product from idea to revenue myself: backend, AI, DevOps, performance and cloud cost, SEO and GEO, outreach and marketing. AI agents plan, build, test, review and deploy behind CI gates; I own the scope, the architecture and the result.
 
 [Stack](#stack) · [What I do](#what-i-do) · [How I ship](#how-i-ship) · [In numbers](#in-numbers) · [Work with me](#work-with-me) · [Open source](#open-source) · [What I build at NestLab Tech](#what-i-build-at-nestlab-tech)
 
@@ -43,36 +44,38 @@ I build production backends and AI systems in Python and TypeScript, and run Nes
 
 ## What I do
 
+For clients and for our own products: the outcome, not the tool list.
+
 | Area | What it means in practice |
 |---|---|
-| **Backend engineering** | Python (FastAPI, Pydantic, SQLAlchemy) and TypeScript (Next.js, Node) services on PostgreSQL and Redis: clean APIs, background jobs, tests that run in CI. |
-| **AI and LLM integration** | Retrieval (RAG, vector search), assistants, extraction and tool-calling agents across Claude, OpenAI, Gemini, Bedrock, Azure OpenAI and open models, with evaluations and cost limits. |
-| **Agentic SDLC automation** | Moving a project to agent-driven development: tracked tasks, AI agents with MCP tools, cross-model code review, local CI in Docker, automated deploys and monitoring. The same setup ships our own products every day. |
-| **Production delivery** | Docker and Docker Swarm on an own OVH VPS fleet behind Cloudflare, Dokploy and Traefik, GitHub Actions CI/CD, monitoring, backups and security hardening, from first commit to operation. |
-| **Go-to-market** | Technical SEO and GEO (JSON-LD, llms.txt, IndexNow, Search Console, Bing), product analytics, email and outreach automation, payments and checkout. |
+| **Backend engineering** | Services and APIs that stay up under real traffic: clean contracts, background jobs, migrations, tests that run on every commit. |
+| **AI and LLM integration** | Retrieval, assistants, extraction and tool-calling agents that ship to production with evaluations, cost limits and a fallback provider. |
+| **Agentic SDLC automation** | Moving a team or a project to agent-driven development: tracked tasks, agents with tools, cross-model review, local CI, automated deploys and monitoring. |
+| **Production delivery** | From first commit to operation on your cloud or ours: CI/CD, staging before production, monitoring, backups with restore drills, security hardening. |
+| **Go-to-market** | Getting the product found and paid for: technical SEO and GEO, analytics, email and outreach automation, payments and checkout. |
 
 ---
 
 ## How I ship
 
-The whole lifecycle, the same way on every product: the tools below are the ones running in production now.
+The whole lifecycle, the same way for client work and for our own products. The tools are in [Stack](#stack); this is what each stage guarantees.
 
-| Stage | | What I use |
+| Stage | | What is guaranteed |
 |---|---|---|
-| **Plan** | <img src="assets/icon/github.svg?v=99a73d09" alt="github" height="22"> <img src="assets/icon/notion.svg?v=fd289841" alt="notion" height="22"> <img src="assets/icon/anthropic.svg?v=83c01d50" alt="anthropic" height="22"> | Written scope and acceptance criteria per task, a task graph with dependencies (TaskMaster), architecture decision records, AI agents (Claude Code) working through MCP tools |
-| **Build** | <img src="assets/icon/python.svg?v=37b894f7" alt="python" height="22"> <img src="assets/icon/fastapi.svg?v=a1a9f902" alt="fastapi" height="22"> <img src="assets/icon/typescript.svg?v=bf869baa" alt="typescript" height="22"> <img src="assets/icon/nextdotjs.svg?v=422e78c7" alt="nextdotjs" height="22"> <img src="assets/icon/drizzle.svg?v=f7cea320" alt="drizzle" height="22"> | Python 3.12 + FastAPI, TypeScript + Next.js 16 / React 19, Drizzle ORM, Better Auth, Tailwind + shadcn/ui |
-| **Test** | <img src="assets/icon/pytest.svg?v=e2091f97" alt="pytest" height="22"> <img src="assets/icon/vitest.svg?v=9572d672" alt="vitest" height="22"> <img src="assets/icon/playwright.svg?v=d0be22ee" alt="playwright" height="22"> <img src="assets/icon/docker.svg?v=b95ef5e4" alt="docker" height="22"> | pytest, Vitest, Playwright e2e and visual baselines, axe accessibility, local CI inside Docker so local and CI give the same result |
-| **Review** | <img src="assets/icon/claude.svg?v=56c4e85d" alt="claude" height="22"> <img src="assets/icon/githubactions.svg?v=b221e58b" alt="githubactions" height="22"> | Cross-model AI code review, Semgrep OWASP SAST, secret scanning, dependency audit |
-| **CI/CD** | <img src="assets/icon/githubactions.svg?v=b221e58b" alt="githubactions" height="22"> <img src="assets/icon/github.svg?v=99a73d09" alt="github" height="22"> <img src="assets/icon/docker.svg?v=b95ef5e4" alt="docker" height="22"> <img src="assets/icon/terraform.svg?v=83a7dc60" alt="terraform" height="22"> | GitHub Actions with SHA-pinned actions, read-only permissions, SBOM and provenance on images, GHCR, staging before production |
-| **Deploy** | <img src="assets/icon/ovh.svg?v=50833164" alt="ovh" height="22"> <img src="assets/icon/cloudflare.svg?v=7465655a" alt="cloudflare" height="22"> <img src="assets/icon/docker.svg?v=b95ef5e4" alt="docker" height="22"> <img src="assets/icon/traefikproxy.svg?v=f5523f8d" alt="traefikproxy" height="22"> <img src="assets/icon/postgresql.svg?v=b5544e3b" alt="postgresql" height="22"> <img src="assets/icon/redis.svg?v=1040b0f5" alt="redis" height="22"> | Docker Swarm and Dokploy with Traefik on an own OVH VPS fleet (EU), Cloudflare Workers, Pages, Tunnel and Access, PostgreSQL, Redis |
-| **Operate** | <img src="assets/icon/uptimekuma.svg?v=ce267f3d" alt="uptimekuma" height="22"> <img src="assets/icon/sentry.svg?v=e3b9c8b4" alt="sentry" height="22"> <img src="assets/icon/grafana.svg?v=3bfcda61" alt="grafana" height="22"> <img src="assets/icon/telegram.svg?v=212cb626" alt="telegram" height="22"> <img src="assets/icon/n8n.svg?v=7c0575f4" alt="n8n" height="22"> | Uptime Kuma, Sentry / GlitchTip, Grafana and Prometheus, n8n alert workflows to Telegram, restic + pg_dump backups with restore drills, Cloudflare WAF and rate limits |
-| **Grow** | <img src="assets/icon/googlesearchconsole.svg?v=7393ffca" alt="googlesearchconsole" height="22"> <img src="assets/icon/posthog.svg?v=e369df16" alt="posthog" height="22"> <img src="assets/icon/brevo.svg?v=b2641830" alt="brevo" height="22"> <img src="assets/icon/stripe.svg?v=1c2c3c30" alt="stripe" height="22"> | Technical SEO and GEO: JSON-LD, llms.txt, markdown twins, IndexNow, Google Search Console, Bing Webmaster, PostHog analytics, Brevo email |
+| **Plan** | <img src="assets/icon/github.svg?v=99a73d09" alt="github" height="22"> <img src="assets/icon/notion.svg?v=fd289841" alt="notion" height="22"> <img src="assets/icon/anthropic.svg?v=83c01d50" alt="anthropic" height="22"> | Written scope and acceptance criteria per task, a dependency graph, decision records; agents work from the plan, not from a chat. |
+| **Build** | <img src="assets/icon/python.svg?v=37b894f7" alt="python" height="22"> <img src="assets/icon/fastapi.svg?v=a1a9f902" alt="fastapi" height="22"> <img src="assets/icon/typescript.svg?v=bf869baa" alt="typescript" height="22"> <img src="assets/icon/nextdotjs.svg?v=422e78c7" alt="nextdotjs" height="22"> <img src="assets/icon/drizzle.svg?v=f7cea320" alt="drizzle" height="22"> | Typed code on one house stack, one name per entity from code to UI, small commits on a single branch. |
+| **Test** | <img src="assets/icon/pytest.svg?v=e2091f97" alt="pytest" height="22"> <img src="assets/icon/vitest.svg?v=9572d672" alt="vitest" height="22"> <img src="assets/icon/playwright.svg?v=d0be22ee" alt="playwright" height="22"> <img src="assets/icon/docker.svg?v=b95ef5e4" alt="docker" height="22"> | Unit, end-to-end and visual tests plus accessibility checks; local CI runs in the same container as the pipeline. |
+| **Review** | <img src="assets/icon/claude.svg?v=56c4e85d" alt="claude" height="22"> <img src="assets/icon/githubactions.svg?v=b221e58b" alt="githubactions" height="22"> | A model from a different family reviews every change; static security analysis, secret and dependency scans block a merge. |
+| **CI/CD** | <img src="assets/icon/githubactions.svg?v=b221e58b" alt="githubactions" height="22"> <img src="assets/icon/github.svg?v=99a73d09" alt="github" height="22"> <img src="assets/icon/docker.svg?v=b95ef5e4" alt="docker" height="22"> <img src="assets/icon/terraform.svg?v=83a7dc60" alt="terraform" height="22"> | Pinned, least-privilege pipelines; signed images with SBOM and provenance; staging always before production. |
+| **Deploy** | <img src="assets/icon/ovh.svg?v=50833164" alt="ovh" height="22"> <img src="assets/icon/cloudflare.svg?v=7465655a" alt="cloudflare" height="22"> <img src="assets/icon/docker.svg?v=b95ef5e4" alt="docker" height="22"> <img src="assets/icon/traefikproxy.svg?v=f5523f8d" alt="traefikproxy" height="22"> <img src="assets/icon/postgresql.svg?v=b5544e3b" alt="postgresql" height="22"> <img src="assets/icon/redis.svg?v=1040b0f5" alt="redis" height="22"> | Reproducible deploys to an own EU server fleet and the edge, with zero-downtime rollouts and a rollback path. |
+| **Operate** | <img src="assets/icon/uptimekuma.svg?v=ce267f3d" alt="uptimekuma" height="22"> <img src="assets/icon/sentry.svg?v=e3b9c8b4" alt="sentry" height="22"> <img src="assets/icon/grafana.svg?v=3bfcda61" alt="grafana" height="22"> <img src="assets/icon/telegram.svg?v=212cb626" alt="telegram" height="22"> <img src="assets/icon/n8n.svg?v=7c0575f4" alt="n8n" height="22"> | Uptime and error alerts to a phone within minutes, backups proven by restore drills, WAF and rate limits at the edge. |
+| **Grow** | <img src="assets/icon/googlesearchconsole.svg?v=7393ffca" alt="googlesearchconsole" height="22"> <img src="assets/icon/posthog.svg?v=e369df16" alt="posthog" height="22"> <img src="assets/icon/brevo.svg?v=b2641830" alt="brevo" height="22"> <img src="assets/icon/stripe.svg?v=1c2c3c30" alt="stripe" height="22"> | Search and AI-answer visibility, product analytics and email measured from day one, wired into the same repository. |
 
 ---
 
 ## In numbers
 
-Counted from the studio's own repositories on 2026-12-11.
+Counted from the studio's own repositories on 2026-12-10.
 
 | | |
 |---|---|
@@ -99,7 +102,7 @@ The code I publish is the code I run. Every public repository, with its live dem
 |---|---|---|---|
 | [**ai-real-estate-assistant**](https://github.com/AleksNeStu/ai-real-estate-assistant) | Open-source AI real estate assistant: RAG + vector search over your own listings, 17 LLM providers, FastAPI + Next.js. Run it on your own server with Docker, or try the live demo. | 332 | [open](https://realty.kittray.com) |
 
-**AleksNeStu/ai-real-estate-assistant** - 332 stars, 118 forks, MIT.
+**AleksNeStu/ai-real-estate-assistant** - 332 stars, 119 forks, MIT.
 
 Retrieval over 17 LLM providers behind one interface, in 9 languages.
 
