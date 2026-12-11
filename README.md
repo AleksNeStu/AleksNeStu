@@ -8,9 +8,9 @@
 
 ### I take the pain out of your process and help you earn from it.
 
-<a href="https://www.linkedin.com/in/avnesterovich"><img src="assets/cta-hire.svg?v=daf8d888" alt="Hire me - B2B contract" height="36"></a> <a href="https://nestlab.tech?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-studio.svg?v=4218c6d3" alt="Visit NestLab Tech" height="36"></a> <a href="https://nestlab.tech/book-a-call?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-call.svg?v=545a5fd0" alt="Book a free 30-minute call" height="36"></a>
+<a href="https://www.linkedin.com/in/avnesterovich"><img src="assets/cta-hire.svg?v=a3ddbed9" alt="Hire me - B2B contract" height="36"></a> <a href="https://nestlab.tech?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-studio.svg?v=e029778d" alt="Visit NestLab Tech" height="36"></a> <a href="https://nestlab.tech/book-a-call?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-call.svg?v=cb7a913d" alt="Book a free 30-minute call" height="36"></a>
 
-<img src="assets/card-stats.svg?v=f7ff88fa" alt="At a glance" width="880">
+<img src="assets/card-stats.svg?v=4f160f1a" alt="At a glance" width="880">
 
 </div>
 
@@ -24,6 +24,10 @@ I have built and run production systems for more than ten years. For the last th
 
 ## Problems I solve
 
+<img src="assets/card-problems.svg?v=54c09318" alt="Problems I solve" width="880">
+
+<details><summary>Text version</summary>
+
 | Your pain | What you get |
 |---|---|
 | **Hours lost every week on email triage, quotes, order entry or RFQs** | An AI workflow takes the routine part, people keep the decisions - the team spends its time on clients, not on copying data. |
@@ -32,11 +36,17 @@ I have built and run production systems for more than ten years. For the last th
 | **Slow CI, fragile deploys and cloud bills that keep growing** | Faster pipelines, staging before production, own EU infrastructure and self-hosted CI runners where they cost less - no overpaying for capacity you do not use. |
 | **A team that needs a senior backend or AI engineer now** | A B2B contractor who works inside your repository and process from week one, with the same discipline on your code as on our own products. |
 
+</details>
+
 ---
 
 ## Measured results
 
 From client projects and from our own products in production. Every number is measured, not estimated.
+
+<img src="assets/card-results.svg?v=c06c4dfe" alt="Measured results" width="880">
+
+<details><summary>Text version</summary>
 
 | | Result | Where |
 |---|---|---|
@@ -48,6 +58,8 @@ From client projects and from our own products in production. Every number is me
 | **−30 %** | LLM cost through structured API responses instead of scraping | Client project |
 | **−46 %** | end-to-end test pipeline time (43.4 → 23.6 min), measured on real runs | EU AI Act Scanner, 2026-12-10 |
 | **−51 %** | quality-gate time (11.8 → 5.8 min) on self-hosted runners | EU AI Act Scanner, 2026-12-10 |
+
+</details>
 
 ---
 
@@ -74,6 +86,10 @@ From client projects and from our own products in production. Every number is me
 
 For clients and for our own products: the outcome, not the tool list.
 
+<img src="assets/card-services.svg?v=a0ea3097" alt="What I do" width="880">
+
+<details><summary>Text version</summary>
+
 | Area | What it means in practice |
 |---|---|
 | **Backend engineering** | Services and APIs that stay up under real traffic: clean contracts, background jobs, migrations, tests that run on every commit. |
@@ -82,13 +98,15 @@ For clients and for our own products: the outcome, not the tool list.
 | **Production delivery** | From first commit to operation on your cloud or ours: CI/CD, staging before production, monitoring, backups with restore drills, security hardening. |
 | **Go-to-market** | Getting the product found and paid for: technical SEO and GEO, analytics, email and outreach automation, payments and checkout. |
 
+</details>
+
 ---
 
 ## How I ship
 
 The whole lifecycle, the same way for client work and for our own products. The tools are in [Stack](#stack); this is what each stage guarantees.
 
-<img src="assets/card-lifecycle.svg?v=ef307634" alt="Delivery lifecycle" width="880">
+<img src="assets/card-lifecycle.svg?v=93172985" alt="Delivery lifecycle" width="880">
 
 | Stage | | What is guaranteed |
 |---|---|---|
@@ -120,13 +138,23 @@ Behind every project is an engineering system I built and tuned on Claude Code o
 
 ## In numbers
 
-Counted from the studio's own repositories on 2026-12-11.
+Open source is public and anyone can run it; most of the work is private - client projects and our own SaaS. Counted from the repositories on 2026-12-11.
+
+<img src="assets/card-numbers.svg?v=17541da1" alt="In numbers" width="880">
+
+<details><summary>Text version</summary>
 
 | | |
 |---|---|
-| **17** | products and services tracked in one placement matrix (auth, payments, deploy, backup, monitoring, SEO per product) |
-| **19** | repositories with their own CI, **150** GitHub Actions workflows |
-| **3762** | engineering tasks closed, each one tracked with a written scope in the repository it belongs to |
+| Open source | **1** public repositories |
+| Open source | **332** stars |
+| Open source | **119** forks |
+| Private | **17** products and services tracked |
+| Private | **19** private repositories with CI |
+| Private | **150** GitHub Actions workflows |
+| Private | **3,762** engineering tasks closed |
+
+</details>
 
 ---
 
@@ -179,7 +207,7 @@ Dated case studies on [nestlab.tech/work](https://nestlab.tech/work?utm_source=g
 
 **Need a senior engineer on contract, or a product built end to end?**
 
-<a href="https://www.linkedin.com/in/avnesterovich"><img src="assets/cta-hire.svg?v=daf8d888" alt="Hire me - B2B contract" height="36"></a> <a href="https://nestlab.tech?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-studio.svg?v=4218c6d3" alt="Visit NestLab Tech" height="36"></a> <a href="https://nestlab.tech/book-a-call?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-call.svg?v=545a5fd0" alt="Book a free 30-minute call" height="36"></a>
+<a href="https://www.linkedin.com/in/avnesterovich"><img src="assets/cta-hire.svg?v=a3ddbed9" alt="Hire me - B2B contract" height="36"></a> <a href="https://nestlab.tech?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-studio.svg?v=e029778d" alt="Visit NestLab Tech" height="36"></a> <a href="https://nestlab.tech/book-a-call?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-call.svg?v=cb7a913d" alt="Book a free 30-minute call" height="36"></a>
 
 </div>
 
