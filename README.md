@@ -6,6 +6,8 @@
 
 **Senior backend & AI engineer · Go-to-market engineer · Founder of NestLab Tech**
 
+### I take the pain out of your process and help you earn from it.
+
 <a href="https://www.linkedin.com/in/avnesterovich"><img src="assets/cta-hire.svg?v=daf8d888" alt="Hire me - B2B contract" height="36"></a> <a href="https://nestlab.tech?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-studio.svg?v=4218c6d3" alt="Visit NestLab Tech" height="36"></a> <a href="https://nestlab.tech/book-a-call?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-call.svg?v=545a5fd0" alt="Book a free 30-minute call" height="36"></a>
 
 <img src="assets/card-stats.svg?v=f7ff88fa" alt="At a glance" width="880">
@@ -16,7 +18,36 @@ I have built and run production systems for more than ten years. For the last th
 
 > I take a product from idea to revenue myself: backend, AI, DevOps, performance and cloud cost, SEO and GEO, outreach and marketing. AI agents plan, build, test, review and deploy behind CI gates; I own the scope, the architecture and the result.
 
-[Stack](#stack) · [What I do](#what-i-do) · [How I ship](#how-i-ship) · [The system behind the work](#the-system-behind-the-work) · [In numbers](#in-numbers) · [Work with me](#work-with-me) · [Open source](#open-source) · [What I build at NestLab Tech](#what-i-build-at-nestlab-tech)
+[Problems I solve](#problems-i-solve) · [Measured results](#measured-results) · [Stack](#stack) · [What I do](#what-i-do) · [How I ship](#how-i-ship) · [The system behind the work](#the-system-behind-the-work) · [In numbers](#in-numbers) · [Work with me](#work-with-me) · [Open source](#open-source) · [What I build at NestLab Tech](#what-i-build-at-nestlab-tech)
+
+---
+
+## Problems I solve
+
+| Your pain | What you get |
+|---|---|
+| **Hours lost every week on email triage, quotes, order entry or RFQs** | An AI workflow takes the routine part, people keep the decisions - the team spends its time on clients, not on copying data. |
+| **An AI pilot that demos well and fails in production** | Retrieval and extraction shipped with evaluations, schema checks and cost limits, measured against a target before it goes live. |
+| **A product idea that needs to earn, not just exist** | Idea to deployed, findable and paid-for product: build, deploy, SEO and GEO, analytics, checkout - one person accountable for the whole path. |
+| **Slow CI, fragile deploys and cloud bills that keep growing** | Faster pipelines, staging before production, own EU infrastructure and self-hosted CI runners where they cost less - no overpaying for capacity you do not use. |
+| **A team that needs a senior backend or AI engineer now** | A B2B contractor who works inside your repository and process from week one, with the same discipline on your code as on our own products. |
+
+---
+
+## Measured results
+
+From client projects and from our own products in production. Every number is measured, not estimated.
+
+| | Result | Where |
+|---|---|---|
+| **94.3 %** | LLM extraction accuracy on production documents, against an 85 % target | Client project (healthcare data) |
+| **45 % → 90 %** | Tier-1 accuracy after prompt engineering with adversarial testing | Client project |
+| **0 %** | invalid attributes shipped, with a 389-attribute schema registry and LLM-as-fixer recovery | Client project |
+| **−65 %** | retrieval latency on a RAG assistant | Client project (Azure AI Search) |
+| **−40 %** | manual sales follow-up effort with AI summaries and Salesforce integration | Client project |
+| **−30 %** | LLM cost through structured API responses instead of scraping | Client project |
+| **−46 %** | end-to-end test pipeline time (43.4 → 23.6 min), measured on real runs | EU AI Act Scanner, 2026-12-10 |
+| **−51 %** | quality-gate time (11.8 → 5.8 min) on self-hosted runners | EU AI Act Scanner, 2026-12-10 |
 
 ---
 
