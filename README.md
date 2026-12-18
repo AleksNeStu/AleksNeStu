@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png?v=1e1a3328" alt="NestLab Tech - a founder-led AI studio in the EU">
 
-# Aleksandr Nesterovich
+# Aleksandr N
 
 **Senior backend & AI engineer · Go-to-market engineer · Founder of NestLab Tech**
 
@@ -18,7 +18,7 @@ I have built and run production systems for more than ten years. For the last th
 
 > I take a product from idea to revenue myself: backend, AI, DevOps, performance and cloud cost, SEO and GEO, outreach and marketing. AI agents plan, build, test, review and deploy behind CI gates; I own the scope, the architecture and the result.
 
-[Problems I solve](#problems-i-solve) · [Measured results](#measured-results) · [Stack](#stack) · [What I do](#what-i-do) · [How I ship](#how-i-ship) · [The system behind the work](#the-system-behind-the-work) · [In numbers](#in-numbers) · [Work with me](#work-with-me) · [Open source](#open-source) · [What I build at NestLab Tech](#what-i-build-at-nestlab-tech)
+[Problems I solve](#problems-i-solve) · [Measured results](#measured-results) · [Portfolio](#portfolio) · [Stack](#stack) · [What I do](#what-i-do) · [How I ship](#how-i-ship) · [The system behind the work](#the-system-behind-the-work) · [In numbers](#in-numbers) · [Work with me](#work-with-me) · [Open source](#open-source) · [What I build at NestLab Tech](#what-i-build-at-nestlab-tech)
 
 ---
 
@@ -60,6 +60,33 @@ From client projects and from our own products in production. Every number is me
 | **−51 %** | quality-gate time (11.8 → 5.8 min) on self-hosted runners | EU AI Act Scanner, 2026-12-10 |
 
 </details>
+
+---
+
+## Portfolio
+
+Selected work by domain and outcome. Client work is described by industry and result, not by client name; the details behind each number are in [Measured results](#measured-results).
+
+### Client work
+
+| Domain | What was built | Outcome |
+|---|---|---|
+| **Healthcare data** | LLM document-extraction pipeline with a 389-attribute schema registry and LLM-as-fixer recovery | **94.3 %** extraction accuracy on production documents against an 85 % target; **0 %** invalid attributes shipped |
+| **Document classification** | Prompt engineering with adversarial testing on production extraction | Tier-1 accuracy **45 % → 90 %** |
+| **Enterprise search** | RAG assistant on Azure AI Search | Retrieval latency **−65 %** |
+| **B2B sales operations** | AI summaries and Salesforce integration for sales follow-up | Manual follow-up effort **−40 %** |
+| **Data acquisition** | Structured API responses replacing HTML scraping | LLM cost **−30 %** |
+
+### Open source
+
+| Repository | What it is | Stars |
+|---|---|---|
+| [**ai-real-estate-assistant**](https://github.com/AleksNeStu/ai-real-estate-assistant) | AI real-estate search: RAG + vector search over your own listings, 17 LLM providers, FastAPI + Next.js. MIT. | 334 |
+| [**ai-news-scraper**](https://github.com/AleksNeStu/ai-news-scraper) | News scraper with RSS subscriptions, semantic search and AI-generated summaries. FastAPI + Next.js + ChromaDB monorepo. | 0 |
+
+### Studio products
+
+Built and operated at NestLab Tech: **EU AI Act Scanner** and **EAA Evidence** (live in production), **PropVector AI**, **CheckCV** and **TuneCV** (in development). Details in [What I build at NestLab Tech](#what-i-build-at-nestlab-tech).
 
 ---
 
@@ -138,7 +165,7 @@ Behind every project is an engineering system I built and tuned on Claude Code o
 
 ## In numbers
 
-Open source is public and anyone can run it; most of the work is private - client projects and our own SaaS. Counted from the repositories on 2026-12-11.
+Open source is public and anyone can run it; most of the work is private - client projects and our own SaaS. Counted from the repositories on 2026-12-11; public repositories on 2026-12-18.
 
 <img src="assets/card-numbers.svg?v=a76b63dc" alt="In numbers" width="880">
 
@@ -146,8 +173,8 @@ Open source is public and anyone can run it; most of the work is private - clien
 
 | | |
 |---|---|
-| Open source | **1** public repositories |
-| Open source | **332** stars |
+| Open source | **2** public repositories |
+| Open source | **334** stars |
 | Open source | **119** forks |
 | Private | **17** products and services tracked |
 | Private | **19** private repositories with CI |
@@ -173,7 +200,8 @@ The code I publish is the code I run. Every public repository, with its live dem
 
 | Repository | What it is | Stars | Live |
 |---|---|---|---|
-| [**ai-real-estate-assistant**](https://github.com/AleksNeStu/ai-real-estate-assistant) | Open-source AI real estate assistant: RAG + vector search over your own listings, 17 LLM providers, FastAPI + Next.js. Run it on your own server with Docker, or try the live demo. | 332 | [open](https://realty.kittray.com) |
+| [**ai-real-estate-assistant**](https://github.com/AleksNeStu/ai-real-estate-assistant) | Open-source AI real estate assistant: RAG + vector search over your own listings, 17 LLM providers, FastAPI + Next.js. Run it on your own server with Docker, or try the live demo. | 334 | [open](https://realty.kittray.com) |
+| [**ai-news-scraper**](https://github.com/AleksNeStu/ai-news-scraper) | AI-powered news scraper with RSS subscriptions, semantic search and AI-generated summaries. FastAPI + Next.js + ChromaDB monorepo. | 0 | - |
 
 **AleksNeStu/ai-real-estate-assistant** - 332 stars, 119 forks, MIT.
 
