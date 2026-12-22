@@ -10,7 +10,7 @@
 
 <a href="https://www.linkedin.com/in/avnesterovich"><img src="assets/cta-hire.svg?v=31e1a7c3" alt="Hire me - B2B contract" height="36"></a> <a href="https://nestlab.tech?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-studio.svg?v=8891d4f3" alt="Visit NestLab Tech" height="36"></a> <a href="https://nestlab.tech/book-a-call?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-call.svg?v=87bd5bd9" alt="Book a free call" height="36"></a>
 
-<img src="assets/card-stats.svg?v=4f160f1a" alt="At a glance: 10+ years building and running production systems; 3 years agentic SDLC, own products in production; 2 products live in production at NestLab Tech; 3,762 engineering tasks shipped, each with a written scope" width="880">
+<img src="assets/card-stats.svg?v=2370fa39" alt="At a glance: 10+ years building and running production systems; 3 years agentic SDLC, own products in production; 2 products live in production at NestLab Tech; 3,833 engineering tasks shipped, each with a written scope" width="880">
 
 </div>
 
@@ -77,12 +77,11 @@ Selected work by domain and outcome. Client work is described by industry and re
 | **B2B sales operations** | AI summaries and Salesforce integration for sales follow-up | Manual follow-up effort **−40 %** |
 | **Data acquisition** | Structured API responses replacing HTML scraping | LLM cost **−30 %** |
 
-### Open source
+### Open source projects
 
 | Repository | What it is | Stars |
 |---|---|---|
-| [**ai-real-estate-assistant**](https://github.com/AleksNeStu/ai-real-estate-assistant) | AI real-estate search: RAG + vector search over your own listings, 17 LLM providers, FastAPI + Next.js. MIT. | 334 |
-| [**ai-news-scraper**](https://github.com/AleksNeStu/ai-news-scraper) | News scraper with RSS subscriptions, semantic search and AI-generated summaries. FastAPI + Next.js + ChromaDB monorepo. | 0 |
+| [**ai-real-estate-assistant**](https://github.com/AleksNeStu/ai-real-estate-assistant) | Open-source AI property search: ask in a sentence, see the matches on a map next to official sale prices. RAG + vector search, 19 LLM providers, FastAPI + Next.js, self-hosted with Docker. Live demo inside. | 335 |
 
 ### Studio products
 
@@ -154,9 +153,9 @@ Behind every project is an engineering system I built and tuned on Claude Code o
 
 | Measured | What it means for a client |
 |---|---|
-| **329** skills | Tuned, versioned procedures for every recurring job: planning, review, deploy, SEO, legal, incident response. |
-| **281** rules | Written engineering rules; 36 of the critical ones are enforced by hooks that block the action, not by a reminder. |
-| **63** MCP servers | Agents reach real systems through tools - clouds, databases, CI, analytics, search consoles - with scoped credentials. |
+| **342** skills | Tuned, versioned procedures for every recurring job: planning, review, deploy, SEO, legal, incident response. |
+| **287** rules | Written engineering rules; 37 of the critical ones are enforced by hooks that block the action, not by a reminder. |
+| **69** MCP servers | Agents reach real systems through tools - clouds, databases, CI, analytics, search consoles - with scoped credentials. |
 | **2 models** per change | The model that writes the code never reviews it: a model from another family does, with a test or a patch for every serious finding. |
 
 **Clients get the same system: their project starts with it on day one, not after months of setup.**
@@ -165,21 +164,21 @@ Behind every project is an engineering system I built and tuned on Claude Code o
 
 ## In numbers
 
-Open source is public and anyone can run it; most of the work is private - client projects and our own SaaS. Counted from the repositories on 2026-12-11; public repositories on 2026-12-18.
+Open source is public and anyone can run it; most of the work is private - client projects and our own SaaS. Counted from the repositories on 2026-12-22.
 
-<img src="assets/card-numbers.svg?v=a76b63dc" alt="In numbers" width="880">
+<img src="assets/card-numbers.svg?v=00ac9936" alt="In numbers" width="880">
 
 <details><summary>Text version</summary>
 
 | | |
 |---|---|
-| Open source | **2** public repositories |
-| Open source | **334** stars |
-| Open source | **119** forks |
-| Private | **17** products and services tracked |
+| Open source | **1** featured repository |
+| Open source | **335** stars |
+| Open source | **117** forks |
+| Private | **18** products and services tracked |
 | Private | **19** private repositories with CI |
-| Private | **150** GitHub Actions workflows |
-| Private | **3,762** engineering tasks closed |
+| Private | **154** GitHub Actions workflows |
+| Private | **3,833** engineering tasks closed |
 
 </details>
 
@@ -196,32 +195,31 @@ Open source is public and anyone can run it; most of the work is private - clien
 
 ## Open source
 
-The code I publish is the code I run. Every public repository, with its live demo where there is one.
+The code I publish is the code I run. Featured repositories, with a live demo where there is one.
 
 | Repository | What it is | Stars | Live |
 |---|---|---|---|
-| [**ai-real-estate-assistant**](https://github.com/AleksNeStu/ai-real-estate-assistant) | Open-source AI real estate assistant: RAG + vector search over your own listings, 17 LLM providers, FastAPI + Next.js. Run it on your own server with Docker, or try the live demo. | 334 | [open](https://realty.kittray.com) |
-| [**ai-news-scraper**](https://github.com/AleksNeStu/ai-news-scraper) | AI-powered news scraper with RSS subscriptions, semantic search and AI-generated summaries. FastAPI + Next.js + ChromaDB monorepo. | 0 | - |
+| [**ai-real-estate-assistant**](https://github.com/AleksNeStu/ai-real-estate-assistant) | Open-source AI property search: ask in a sentence, see the matches on a map next to official sale prices. RAG + vector search, 19 LLM providers, FastAPI + Next.js, self-hosted with Docker. Live demo inside. | 335 | [open](https://demo.propvectorai.com) |
 
-**AleksNeStu/ai-real-estate-assistant** - 332 stars, 119 forks, MIT.
+**AleksNeStu/ai-real-estate-assistant** - 335 stars, 117 forks, MIT.
 
 | Measured on the repository | |
 |---|---|
-| **17** | LLM providers behind one interface, local Ollama included |
+| **19** | LLM providers behind one interface, local Ollama included |
 | **9** | interface languages on one index |
-| **32** | tagged releases, latest v5.10.0 |
-| **1,945** | commits on the default branch |
-| **197** | merged pull requests |
+| **33** | tagged releases, latest v5.13.0 |
+| **2,093** | commits on the default branch |
+| **210** | merged pull requests |
 | **7** | contributors |
 
-Counted from the GitHub API on 2026-12-11.
+Counted from the GitHub API on 2026-12-22.
 
 ### Run it yourself: what you get and what it costs
 
 | You get | You take on |
 |---|---|
 | Your listings and your buyers' questions stay on your own server - only the model provider you choose sees a query, and none does with a local model | You run it: updates, backups and uptime are yours |
-| Any of 17 LLM providers, or a local model through Ollama: no per-query API bill and it works offline | You bring the model keys and pay the provider, or the hardware for a local model |
+| Any of 19 LLM providers, a local model through Ollama included: no per-query API bill and it works offline | You bring the model keys and pay the provider, or the hardware for a local model |
 | MIT licence: change it, white-label it, ship it inside your own product | No managed MLS or portal integrations - those are the hosted PropVector AI tier |
 | Copy one compose file and run docker compose up -d; Kubernetes manifests and a self-host deploy workflow are in the repository | No SLA or support contract unless you engage the studio |
 | Every line is inspectable - the same code that runs the live demo |  |
@@ -229,9 +227,9 @@ Counted from the GitHub API on 2026-12-11.
 Prefer it managed, with integrations? That is [PropVector AI](https://nestlab.tech/products/propvectorai?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme), the hosted tier - waitlist open.
 
 
-[Live demo](https://realty.kittray.com)
+[Live demo](https://demo.propvectorai.com)
 
-<img src="https://raw.githubusercontent.com/AleksNeStu/ai-real-estate-assistant/dev/assets/screenshots/home-dark.png" alt="OpenStore - property search" width="700">
+<img src="https://raw.githubusercontent.com/AleksNeStu/ai-real-estate-assistant/dev/assets/screenshots/search-dark.png" alt="OpenStore - property search" width="700">
 
 ---
 
@@ -246,10 +244,10 @@ Dated case studies on [nestlab.tech/work](https://nestlab.tech/work?utm_source=g
 |---|---|---|---|
 | <img src="assets/products/euaigap-tile.svg?v=b51d5314" alt="" width="32" height="32"><br>[**EU AI Act Scanner**](https://nestlab.tech/products/euaigap?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/euaigap.webp?v=3fd21f22" alt="EU AI Act Scanner - screenshot" width="220"> | Automated EU AI Act (Regulation 2024/1689) compliance assessment: 5-tier risk classification, 8-area scoring, 4 generated compliance documents. | Live | [euaigap.com](https://euaigap.com) |
 | <img src="assets/products/eaaevidence-tile.svg?v=95060438" alt="" width="32" height="32"><br>[**EAA Evidence**](https://nestlab.tech/products/eaaevidence?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/eaaevidence.webp?v=431238ab" alt="EAA Evidence - screenshot" width="220"> | Accessibility evidence packs for EU web agencies: an EAA accessibility statement, a WCAG 2.2 AA conformance report and a dated scan history per client site. | Live | [eaaevidence.com](https://eaaevidence.com) |
-| <img src="assets/products/propvectorai-tile.svg?v=967d8537" alt="" width="32" height="32"><br>[**PropVector AI**](https://nestlab.tech/products/propvectorai?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/propvectorai.webp?v=7e8b2bee" alt="PropVector AI - screenshot" width="220"> | Commercial AI real-estate SaaS. ChromaDB vector search, MLS integration, 9 languages, ROI / CMA valuation, multi-year price forecast. In development. | Waitlist | [propvectorai.com](https://propvectorai.com)<br>[live demo](https://realty.kittray.com/) |
+| <img src="assets/products/propvectorai-tile.svg?v=967d8537" alt="" width="32" height="32"><br>[**PropVector AI**](https://nestlab.tech/products/propvectorai?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/propvectorai.webp?v=7e8b2bee" alt="PropVector AI - screenshot" width="220"> | Commercial AI real-estate SaaS. ChromaDB vector search, MLS integration, 9 languages, ROI / CMA valuation, multi-year price forecast. In development. | Waitlist | [propvectorai.com](https://propvectorai.com)<br>[live demo](https://demo.propvectorai.com/) |
 | <img src="assets/products/checkcv-tile.svg?v=2d341bca" alt="" width="32" height="32"><br>[**CheckCV**](https://nestlab.tech/products/checkcv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/checkcv.webp?v=d7bac67d" alt="CheckCV - screenshot" width="220"> | CV analysis for recruiting teams. Multi-format parsing, AI scoring, weighted rubric, candidate pipeline, white-label branding. In development, waitlist open. | Waitlist | [checkcv.co](https://checkcv.co) |
 | <img src="assets/products/tunecv-tile.svg?v=60ca7a0d" alt="" width="32" height="32"><br>[**TuneCV**](https://nestlab.tech/products/tunecv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/tunecv.webp?v=70c892ae" alt="TuneCV - screenshot" width="220"> | See your resume the way an ATS reads it: score a CV against a job post, fix what is missing, tailor and track. In development, waitlist open. | Waitlist | [tunecv.co](https://tunecv.co) |
-| <img src="assets/products/openstore-tile.svg?v=f70c37a7" alt="" width="32" height="32"><br>[**AI Real Estate Assistant**](https://nestlab.tech/products/openstore?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/openstore.webp?v=7e8b2bee" alt="AI Real Estate Assistant - screenshot" width="220"> | Open-source AI real-estate search, MIT licensed. RAG with ChromaDB, 17 LLM providers, 9 languages. The open-source sibling of PropVector AI. | MIT | [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant)<br>[live demo](https://realty.kittray.com/) |
+| <img src="assets/products/openstore-tile.svg?v=f70c37a7" alt="" width="32" height="32"><br>[**AI Real Estate Assistant**](https://nestlab.tech/products/openstore?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/openstore.webp?v=7e8b2bee" alt="AI Real Estate Assistant - screenshot" width="220"> | Open-source AI real-estate search, MIT licensed. RAG with ChromaDB, 19 LLM providers, 9 languages. The open-source sibling of PropVector AI. | MIT | [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant)<br>[live demo](https://demo.propvectorai.com/) |
 
 ---
 
