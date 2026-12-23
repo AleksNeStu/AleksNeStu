@@ -10,7 +10,7 @@
 
 <a href="https://www.linkedin.com/in/avnesterovich"><img src="assets/cta-hire.svg?v=31e1a7c3" alt="Hire me - B2B contract" height="36"></a> <a href="https://nestlab.tech?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-studio.svg?v=8891d4f3" alt="Visit NestLab Tech" height="36"></a> <a href="https://nestlab.tech/book-a-call?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-call.svg?v=87bd5bd9" alt="Book a free call" height="36"></a>
 
-<img src="assets/card-stats.svg?v=2370fa39" alt="At a glance: 10+ years building and running production systems; 3 years agentic SDLC, own products in production; 2 products live in production at NestLab Tech; 3,833 engineering tasks shipped, each with a written scope" width="880">
+<img src="assets/card-stats.svg?v=fc5e945f" alt="At a glance: 10+ years building and running production systems; 3 years agentic SDLC, own products in production; 2 products live in production at NestLab Tech; 3,805 engineering tasks shipped, each with a written scope" width="880">
 
 </div>
 
@@ -153,7 +153,7 @@ Behind every project is an engineering system I built and tuned on Claude Code o
 
 | Measured | What it means for a client |
 |---|---|
-| **342** skills | Tuned, versioned procedures for every recurring job: planning, review, deploy, SEO, legal, incident response. |
+| **343** skills | Tuned, versioned procedures for every recurring job: planning, review, deploy, SEO, legal, incident response. |
 | **287** rules | Written engineering rules; 37 of the critical ones are enforced by hooks that block the action, not by a reminder. |
 | **69** MCP servers | Agents reach real systems through tools - clouds, databases, CI, analytics, search consoles - with scoped credentials. |
 | **2 models** per change | The model that writes the code never reviews it: a model from another family does, with a test or a patch for every serious finding. |
@@ -164,9 +164,9 @@ Behind every project is an engineering system I built and tuned on Claude Code o
 
 ## In numbers
 
-Open source is public and anyone can run it; most of the work is private - client projects and our own SaaS. Counted from the repositories on 2026-12-22.
+Open source is public and anyone can run it; most of the work is private - client projects and our own SaaS. Counted from the repositories on 2026-12-23.
 
-<img src="assets/card-numbers.svg?v=00ac9936" alt="In numbers" width="880">
+<img src="assets/card-numbers.svg?v=ff3dae08" alt="In numbers" width="880">
 
 <details><summary>Text version</summary>
 
@@ -176,9 +176,9 @@ Open source is public and anyone can run it; most of the work is private - clien
 | Open source | **335** stars |
 | Open source | **117** forks |
 | Private | **18** products and services tracked |
-| Private | **19** private repositories with CI |
-| Private | **154** GitHub Actions workflows |
-| Private | **3,833** engineering tasks closed |
+| Private | **13** private repositories with CI |
+| Private | **140** GitHub Actions workflows |
+| Private | **3,805** engineering tasks closed |
 
 </details>
 
@@ -207,12 +207,12 @@ The code I publish is the code I run. Featured repositories, with a live demo wh
 |---|---|
 | **19** | LLM providers behind one interface, local Ollama included |
 | **9** | interface languages on one index |
-| **33** | tagged releases, latest v5.13.0 |
-| **2,093** | commits on the default branch |
+| **34** | tagged releases, latest v5.16.0 |
+| **2,116** | commits on the default branch |
 | **210** | merged pull requests |
 | **7** | contributors |
 
-Counted from the GitHub API on 2026-12-22.
+Counted from the GitHub API on 2026-12-23.
 
 ### Run it yourself: what you get and what it costs
 
