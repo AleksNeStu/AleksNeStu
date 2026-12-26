@@ -10,7 +10,7 @@
 
 <a href="https://www.linkedin.com/in/avnesterovich"><img src="assets/cta-hire.svg?v=31e1a7c3" alt="Hire me - B2B contract" height="36"></a> <a href="https://nestlab.tech?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-studio.svg?v=8891d4f3" alt="Visit NestLab Tech" height="36"></a> <a href="https://nestlab.tech/book-a-call?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme"><img src="assets/cta-call.svg?v=87bd5bd9" alt="Book a free call" height="36"></a>
 
-<img src="assets/card-stats.svg?v=fc5e945f" alt="At a glance: 10+ years building and running production systems; 3 years agentic SDLC, own products in production; 2 products live in production at NestLab Tech; 3,805 engineering tasks shipped, each with a written scope" width="880">
+<img src="assets/card-stats.svg?v=53eb9571" alt="At a glance: 10+ years building and running production systems; 3 years agentic SDLC, own products in production; 5 products live in production at NestLab Tech; 4,128 engineering tasks shipped, each with a written scope" width="880">
 
 </div>
 
@@ -85,7 +85,7 @@ Selected work by domain and outcome. Client work is described by industry and re
 
 ### Studio products
 
-Built and operated at NestLab Tech: **EU AI Act Scanner** and **EAA Evidence** (live in production), **PropVector AI**, **CheckCV** and **TuneCV** (in development). Details in [What I build at NestLab Tech](#what-i-build-at-nestlab-tech).
+Built and operated at NestLab Tech: **EU AI Act Scanner**, **EAA Evidence**, **PropVector AI**, **CheckCV** and **TuneCV** (live in production). Details in [What I build at NestLab Tech](#what-i-build-at-nestlab-tech).
 
 ---
 
@@ -153,8 +153,8 @@ Behind every project is an engineering system I built and tuned on Claude Code o
 
 | Measured | What it means for a client |
 |---|---|
-| **343** skills | Tuned, versioned procedures for every recurring job: planning, review, deploy, SEO, legal, incident response. |
-| **287** rules | Written engineering rules; 37 of the critical ones are enforced by hooks that block the action, not by a reminder. |
+| **350** skills | Tuned, versioned procedures for every recurring job: planning, review, deploy, SEO, legal, incident response. |
+| **288** rules | Written engineering rules; 38 of the critical ones are enforced by hooks that block the action, not by a reminder. |
 | **69** MCP servers | Agents reach real systems through tools - clouds, databases, CI, analytics, search consoles - with scoped credentials. |
 | **2 models** per change | The model that writes the code never reviews it: a model from another family does, with a test or a patch for every serious finding. |
 
@@ -164,9 +164,9 @@ Behind every project is an engineering system I built and tuned on Claude Code o
 
 ## In numbers
 
-Open source is public and anyone can run it; most of the work is private - client projects and our own SaaS. Counted from the repositories on 2026-12-23.
+Open source is public and anyone can run it; most of the work is private - client projects and our own SaaS. Counted from the repositories on 2026-12-26.
 
-<img src="assets/card-numbers.svg?v=ff3dae08" alt="In numbers" width="880">
+<img src="assets/card-numbers.svg?v=c1dd1d81" alt="In numbers" width="880">
 
 <details><summary>Text version</summary>
 
@@ -174,11 +174,11 @@ Open source is public and anyone can run it; most of the work is private - clien
 |---|---|
 | Open source | **1** featured repository |
 | Open source | **335** stars |
-| Open source | **117** forks |
+| Open source | **118** forks |
 | Private | **18** products and services tracked |
 | Private | **13** private repositories with CI |
-| Private | **140** GitHub Actions workflows |
-| Private | **3,805** engineering tasks closed |
+| Private | **144** GitHub Actions workflows |
+| Private | **4,128** engineering tasks closed |
 
 </details>
 
@@ -201,18 +201,18 @@ The code I publish is the code I run. Featured repositories, with a live demo wh
 |---|---|---|---|
 | [**ai-real-estate-assistant**](https://github.com/AleksNeStu/ai-real-estate-assistant) | Open-source AI property search: ask in a sentence, see the matches on a map next to official sale prices. RAG + vector search, 19 LLM providers, FastAPI + Next.js, self-hosted with Docker. Live demo inside. | 335 | [open](https://demo.propvectorai.com) |
 
-**AleksNeStu/ai-real-estate-assistant** - 335 stars, 117 forks, MIT.
+**AleksNeStu/ai-real-estate-assistant** - 335 stars, 118 forks, MIT.
 
 | Measured on the repository | |
 |---|---|
 | **19** | LLM providers behind one interface, local Ollama included |
 | **9** | interface languages on one index |
-| **34** | tagged releases, latest v5.16.0 |
-| **2,116** | commits on the default branch |
+| **37** | tagged releases, latest v5.19.0 |
+| **2,207** | commits on the default branch |
 | **210** | merged pull requests |
 | **7** | contributors |
 
-Counted from the GitHub API on 2026-12-23.
+Counted from the GitHub API on 2026-12-26.
 
 ### Run it yourself: what you get and what it costs
 
@@ -220,11 +220,11 @@ Counted from the GitHub API on 2026-12-23.
 |---|---|
 | Your listings and your buyers' questions stay on your own server - only the model provider you choose sees a query, and none does with a local model | You run it: updates, backups and uptime are yours |
 | Any of 19 LLM providers, a local model through Ollama included: no per-query API bill and it works offline | You bring the model keys and pay the provider, or the hardware for a local model |
-| MIT licence: change it, white-label it, ship it inside your own product | No managed MLS or portal integrations - those are the hosted PropVector AI tier |
+| MIT licence: change it, white-label it, ship it inside your own product | No managed MLS or portal integrations |
 | Copy one compose file and run docker compose up -d; Kubernetes manifests and a self-host deploy workflow are in the repository | No SLA or support contract unless you engage the studio |
 | Every line is inspectable - the same code that runs the live demo |  |
 
-Prefer it managed, with integrations? That is [PropVector AI](https://nestlab.tech/products/propvectorai?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme), the hosted tier - waitlist open.
+Prefer it ready-made? [PropVector AI](https://nestlab.tech/products/propvectorai?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme), the service for estate agencies in Poland that grew from this project, is live: 14 days free.
 
 
 [Live demo](https://demo.propvectorai.com)
@@ -235,19 +235,19 @@ Prefer it managed, with integrations? That is [PropVector AI](https://nestlab.te
 
 ## What I build at NestLab Tech
 
-**NestLab Tech — A founder-led AI studio in the EU. Five SaaS products, two of them live in production, one open-source project, AI automation services.**
+**NestLab Tech — A founder-led AI studio in the EU. Five SaaS products live in production, one open-source project, AI automation services.**
 
 Five products under our own brand, plus the open-source project they are built on.
 Dated case studies on [nestlab.tech/work](https://nestlab.tech/work?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme).
 
 | Product | What it does | Status | Site |
 |---|---|---|---|
-| <img src="assets/products/euaigap-tile.svg?v=b51d5314" alt="" width="32" height="32"><br>[**EU AI Act Scanner**](https://nestlab.tech/products/euaigap?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/euaigap.webp?v=3fd21f22" alt="EU AI Act Scanner - screenshot" width="220"> | Automated EU AI Act (Regulation 2024/1689) compliance assessment: 5-tier risk classification, 8-area scoring, 4 generated compliance documents. | Live | [euaigap.com](https://euaigap.com) |
-| <img src="assets/products/eaaevidence-tile.svg?v=95060438" alt="" width="32" height="32"><br>[**EAA Evidence**](https://nestlab.tech/products/eaaevidence?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/eaaevidence.webp?v=431238ab" alt="EAA Evidence - screenshot" width="220"> | Accessibility evidence packs for EU web agencies: an EAA accessibility statement, a WCAG 2.2 AA conformance report and a dated scan history per client site. | Live | [eaaevidence.com](https://eaaevidence.com) |
-| <img src="assets/products/propvectorai-tile.svg?v=967d8537" alt="" width="32" height="32"><br>[**PropVector AI**](https://nestlab.tech/products/propvectorai?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/propvectorai.webp?v=7e8b2bee" alt="PropVector AI - screenshot" width="220"> | Commercial AI real-estate SaaS. ChromaDB vector search, MLS integration, 9 languages, ROI / CMA valuation, multi-year price forecast. In development. | Waitlist | [propvectorai.com](https://propvectorai.com)<br>[live demo](https://demo.propvectorai.com/) |
-| <img src="assets/products/checkcv-tile.svg?v=2d341bca" alt="" width="32" height="32"><br>[**CheckCV**](https://nestlab.tech/products/checkcv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/checkcv.webp?v=d7bac67d" alt="CheckCV - screenshot" width="220"> | CV analysis for recruiting teams. Multi-format parsing, AI scoring, weighted rubric, candidate pipeline, white-label branding. In development, waitlist open. | Waitlist | [checkcv.co](https://checkcv.co) |
-| <img src="assets/products/tunecv-tile.svg?v=60ca7a0d" alt="" width="32" height="32"><br>[**TuneCV**](https://nestlab.tech/products/tunecv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/tunecv.webp?v=70c892ae" alt="TuneCV - screenshot" width="220"> | See your resume the way an ATS reads it: score a CV against a job post, fix what is missing, tailor and track. In development, waitlist open. | Waitlist | [tunecv.co](https://tunecv.co) |
-| <img src="assets/products/openstore-tile.svg?v=f70c37a7" alt="" width="32" height="32"><br>[**AI Real Estate Assistant**](https://nestlab.tech/products/openstore?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/openstore.webp?v=7e8b2bee" alt="AI Real Estate Assistant - screenshot" width="220"> | Open-source AI real-estate search, MIT licensed. RAG with ChromaDB, 19 LLM providers, 9 languages. The open-source sibling of PropVector AI. | MIT | [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant)<br>[live demo](https://demo.propvectorai.com/) |
+| <img src="assets/products/euaigap-tile.svg?v=b51d5314" alt="" width="32" height="32"><br>[**EU AI Act Scanner**](https://nestlab.tech/products/euaigap?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/euaigap.webp?v=c78725bd" alt="EU AI Act Scanner - screenshot" width="220"> | Automated EU AI Act (Regulation 2024/1689) compliance assessment: 5-tier risk classification, 8-area scoring, 4 generated compliance documents. | Live | [euaigap.com](https://euaigap.com) |
+| <img src="assets/products/eaaevidence-tile.svg?v=95060438" alt="" width="32" height="32"><br>[**EAA Evidence**](https://nestlab.tech/products/eaaevidence?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/eaaevidence.webp?v=8c611623" alt="EAA Evidence - screenshot" width="220"> | Accessibility evidence packs for EU web agencies: an EAA accessibility statement, a WCAG 2.2 AA conformance report and a dated scan history per client site. | Live | [eaaevidence.com](https://eaaevidence.com) |
+| <img src="assets/products/propvectorai-tile.svg?v=74a455ab" alt="" width="32" height="32"><br>[**PropVector AI**](https://nestlab.tech/products/propvectorai?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/propvectorai.webp?v=7d948a67" alt="PropVector AI - screenshot" width="220"> | Price analysis for small estate agencies in Poland, from what buyers really paid. A link or a PDF for the seller. 14 days free, no card. | Live | [propvectorai.com](https://propvectorai.com) |
+| <img src="assets/products/checkcv-tile.svg?v=1ba65dc3" alt="" width="32" height="32"><br>[**CheckCV**](https://nestlab.tech/products/checkcv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/checkcv.webp?v=3c3d6e16" alt="CheckCV - screenshot" width="220"> | Bulk CV formatting for staffing agencies: upload a batch, export it in your agency branding, with an audit trail on each CV. Live, 14 days free. | Live | [checkcv.co](https://checkcv.co) |
+| <img src="assets/products/tunecv-tile.svg?v=fac11e55" alt="" width="32" height="32"><br>[**TuneCV**](https://nestlab.tech/products/tunecv?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/tunecv.webp?v=248665ec" alt="TuneCV - screenshot" width="220"> | See your resume the way an ATS reads it: score a CV against a job post, fix what is missing, tailor and track. Live, with a free check. | Live | [tunecv.co](https://tunecv.co) |
+| <img src="assets/products/openstore-tile.svg?v=f70c37a7" alt="" width="32" height="32"><br>[**AI Real Estate Assistant**](https://nestlab.tech/products/openstore?utm_source=github&utm_medium=referral&utm_campaign=product_showcase&utm_content=readme)<br><img src="assets/previews/openstore.webp?v=4b6ac0d1" alt="AI Real Estate Assistant - screenshot" width="220"> | Open-source AI real-estate search, MIT licensed. RAG with ChromaDB, 19 LLM providers, 10 languages. The open-source sibling of PropVector AI. | MIT | [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant)<br>[live demo](https://demo.propvectorai.com/) |
 
 ---
 
