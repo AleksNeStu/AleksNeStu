@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png?v=1e1a3328" alt="NestLab Tech - a founder-led AI studio in the EU">
+<img src="assets/banner.png?v=dab432d0" alt="NestLab Tech - Less manual work. More leads.">
 
 # Aleksandr N
 
